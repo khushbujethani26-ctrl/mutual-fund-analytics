@@ -1,0 +1,41 @@
+amfi_code,scheme_name,sub_category,beta,alpha_daily,alpha_annual_pct,r_squared,p_value
+119551,SBI Bluechip Fund - Regular Plan - Growth,Large Cap,-0.031751,0.000921,23.201007,0.000887,0.313143
+119552,SBI Bluechip Fund - Direct Plan - Growth,Large Cap,-0.026159,0.000788,19.868599,0.000585,0.412706
+119598,SBI Small Cap Fund - Regular Plan - Growth,Small Cap,-0.023196,0.001204,30.336965,0.000141,0.687179
+119599,SBI Small Cap Fund - Direct Plan - Growth,Small Cap,0.062002,0.000194,4.882422,0.001026,0.278004
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,Gilt,-0.006414,0.000223,5.620895,0.000434,0.480386
+100016,HDFC Top 100 Fund - Regular Plan - Growth,Large Cap,-0.058268,0.000149,3.747581,0.002665,0.080264
+125497,HDFC Top 100 Fund - Direct Plan - Growth,Large Cap,0.04882,0.000704,17.729755,0.00184,0.146176
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,Mid Cap,0.005104,0.001079,27.195355,1.2e-05,0.906369
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,Mid Cap,0.009054,0.000476,11.989101,4e-05,0.829518
+100025,HDFC Short Term Debt Fund - Regular - Growth,Short Duration,0.001158,0.00017,4.281792,1.5e-05,0.897012
+120503,ICICI Pru Bluechip Fund - Regular - Growth,Large Cap,-0.040269,0.000703,17.703302,0.001397,0.205437
+120504,ICICI Pru Bluechip Fund - Direct - Growth,Large Cap,0.016232,0.000841,21.194827,0.000212,0.621855
+120505,ICICI Pru Midcap Fund - Regular - Growth,Mid Cap,0.000549,0.001161,29.263583,0.0,0.99009
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,Value,0.041896,0.000645,16.253853,0.001257,0.229785
+120507,ICICI Pru Liquid Fund - Regular - Growth,Liquid,-0.000444,0.000268,6.74621,0.000134,0.694748
+118632,Nippon India Large Cap Fund - Regular - Growth,Large Cap,-0.008354,0.000866,21.829398,5.8e-05,0.796646
+118633,Nippon India Large Cap Fund - Direct - Growth,Large Cap,-0.036639,0.000621,15.643836,0.001138,0.253157
+118634,Nippon India Small Cap Fund - Regular - Growth,Small Cap,0.103497,0.000694,17.500722,0.002793,0.073339
+118635,Nippon India ETF Nifty 50 BeES,Index/ETF,-0.001434,0.000601,15.136355,2e-06,0.961567
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Gilt,0.001257,0.000201,5.074773,1.7e-05,0.890549
+120841,Kotak Bluechip Fund - Regular - Growth,Large Cap,0.036356,0.000518,13.042924,0.001211,0.238459
+120842,Kotak Emerging Equity Fund - Regular - Growth,Mid Cap,0.018057,0.00031,7.804439,0.000169,0.659647
+120843,Kotak Flexicap Fund - Regular - Growth,Flexi Cap,-0.02283,0.001085,27.330465,0.000343,0.530528
+120844,Kotak Liquid Fund - Regular - Growth,Liquid,-0.000401,0.000256,6.455677,0.000101,0.73331
+119092,Axis Bluechip Fund - Regular - Growth,Large Cap,0.009731,0.000274,6.89953,8.1e-05,0.760808
+119093,Axis Bluechip Fund - Direct - Growth,Large Cap,0.025883,0.000327,8.232801,0.000569,0.419121
+119094,Axis Midcap Fund - Regular - Growth,Mid Cap,-0.066265,0.001035,26.076669,0.001937,0.135988
+119095,Axis Small Cap Fund - Regular - Growth,Small Cap,-0.066951,0.000191,4.801595,0.001185,0.243608
+101206,ABSL Frontline Equity Fund - Regular - Growth,Large Cap,0.021086,0.000849,21.399785,0.000348,0.527551
+101207,ABSL Small Cap Fund - Regular - Growth,Small Cap,-0.065289,0.000432,10.897092,0.001064,0.269234
+101208,ABSL Liquid Fund - Regular - Growth,Liquid,0.000267,0.000242,6.086146,4.6e-05,0.818214
+102885,UTI Nifty 50 Index Fund - Regular - Growth,Index,-0.019487,0.000677,17.048757,0.000383,0.507595
+102886,UTI Mid Cap Fund - Regular - Growth,Mid Cap,-0.042125,0.000115,2.89694,0.000896,0.310578
+102887,UTI Flexi Cap Fund - Regular - Growth,Flexi Cap,0.016683,0.000643,16.211257,0.000186,0.644047
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Large Cap,0.023684,0.001071,26.983751,0.000463,0.466427
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Large & Mid Cap,-0.026388,0.000828,20.87301,0.000486,0.45537
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,ELSS,0.018134,0.001122,28.270368,0.000175,0.654295
+149322,DSP Top 100 Equity Fund - Regular - Growth,Large Cap,-0.00405,0.000523,13.17319,1.3e-05,0.90199
+149323,DSP Midcap Fund - Regular - Growth,Mid Cap,-0.002523,0.001055,26.598578,3e-06,0.950525
+149324,DSP Small Cap Fund - Regular - Growth,Small Cap,0.011455,0.001193,30.057878,3.5e-05,0.840494
